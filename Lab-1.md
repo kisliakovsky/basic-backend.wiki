@@ -15,6 +15,7 @@ _Pay attention you may have system Python installed. Make sure you know how to p
    * [by a direct link](https://www.jetbrains.com/pycharm/download)  
 _You may use any other IDE you prefer but PyCharm will be used as IDE in the description below._  
 - [Download and install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)  
+- [Download and install Postman](https://www.postman.com/downloads/)
 # Task description
 1. [Create a GitHub account](https://github.com/join) (or [use an existing one](https://github.com/login))
 2. Fork [basic-backend repository](https://github.com/kisliakovsky/basic-backend) ([instruction](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo))
@@ -24,4 +25,7 @@ _The video instruction is for Intellij IDEA but can be applied to PyCharm as wel
    * Select Conda Python interpreter if you have Anaconda installed  
      ![](./python_interpreter.png)
 5. Run the server ([instruction](https://github.com/kisliakovsky/basic-backend/blob/main/README.md#launch-from-the-command-line))
+6. Try to send requests to the server using [its API description](https://github.com/kisliakovsky/basic-backend/blob/main/README.md#server-api)  
+GET requests may be sent from the browser  
+
  
