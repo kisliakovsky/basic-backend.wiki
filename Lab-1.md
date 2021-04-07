@@ -21,5 +21,7 @@ _You may use any other IDE you prefer but PyCharm will be used as IDE in the des
 3. [Clone the forked repository to your local machine](https://youtu.be/aBVOAnygcZw)  
 _The video instruction is for Intellij IDEA but can be applied to PyCharm as well_
 4. Open the cloned repository in PyCharm Community IDE
+   * Select Conda Python interpreter if you have Anaconda installed  
+     ![](./python_interpreter.png)
 
  
