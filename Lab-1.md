@@ -1,0 +1,25 @@
+# Prerequisites
+- Download and install Python. It may be downloaded 
+   * [with Anaconda distribution](https://docs.anaconda.com/anaconda/install/) which also includes [Conda](https://docs.conda.io/en/latest/) (recommended)  
+   * [by a direct link](https://www.python.org/downloads/)  
+_Pay attention you may have system Python installed. Make sure you know how to prevent conflicts or sort them out otherwise use Anaconda._
+- Download and install pip. 
+   * If you have Anaconda installed just run the following command from the command line:
+```sh
+~ conda install pip
+```
+*
+   * Otherwise use [the official documentation](https://pip.pypa.io/en/stable/installing/)
+- Download and install PyCharm Community IDE. It may be downloaded 
+   * [via JetBrains Toolbox](https://www.jetbrains.com/toolbox-app/) (recommended)  
+   * [by a direct link](https://www.jetbrains.com/pycharm/download)  
+_You may use any other IDE you prefer but PyCharm will be used as IDE in the description below._  
+- [Download and install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)  
+# Task description
+1. [Create a GitHub account](https://github.com/join) (or [use an existing one](https://github.com/login))
+2. Fork [basic-backend repository](https://github.com/kisliakovsky/basic-backend) ([instruction](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo))
+3. [Clone the forked repository to your local machine](https://youtu.be/aBVOAnygcZw)  
+_The video instruction is for Intellij IDEA but can be applied to PyCharm as well_
+4. Open the cloned repository in PyCharm Community IDE
+
+ 
