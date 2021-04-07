@@ -19,7 +19,7 @@ _You may use any other IDE you prefer but PyCharm will be used as IDE in the des
 # Task description
 1. [Create a GitHub account](https://github.com/join) (or [use an existing one](https://github.com/login))
 2. Fork [basic-backend repository](https://github.com/kisliakovsky/basic-backend) ([instruction](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo))
-3. [Clone the forked repository to your local machine](https://youtu.be/aBVOAnygcZw)  
+3. Clone the forked repository to your local machine ([video instruction](https://youtu.be/aBVOAnygcZw))   
 _The video instruction is for Intellij IDEA but can be applied to PyCharm as well_
 4. Open the cloned repository in PyCharm Community IDE
    * Select Conda Python interpreter if you have Anaconda installed  
