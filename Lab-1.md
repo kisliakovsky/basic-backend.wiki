@@ -23,5 +23,5 @@ _The video instruction is for Intellij IDEA but can be applied to PyCharm as wel
 4. Open the cloned repository in PyCharm Community IDE
    * Select Conda Python interpreter if you have Anaconda installed  
      ![](./python_interpreter.png)
-
+5. Run the server ([instruction](https://github.com/kisliakovsky/basic-backend/blob/main/README.md#launch-from-the-command-line))
  
