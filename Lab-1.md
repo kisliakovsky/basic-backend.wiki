@@ -32,7 +32,7 @@ To send both GET and POST requests you may use Postman. Also you may import [the
 7. Explore [the source code of the server app](https://github.com/kisliakovsky/basic-backend/tree/main/project) 
    - Find HTTP request handlers and SQL statements
    - Take a look at [the script](https://github.com/kisliakovsky/basic-backend/blob/main/script/db_init.py) to prepare [SQLite DB file](https://github.com/kisliakovsky/basic-backend/blob/main/db/main.db)
-8. Add a user with your name and a random phone number to DB either [with HTTP request](https://github.com/kisliakovsky/basic-backend#create-a-user) or with SQL statement.
+8. Add a user with **your name** and a random phone number to DB either [with HTTP request](https://github.com/kisliakovsky/basic-backend#create-a-user) or with SQL statement.
 9. Commit and push changes ([instruction](https://www.jetbrains.com/help/pycharm/commit-and-push-changes.html))
 
  
